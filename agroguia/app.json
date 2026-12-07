@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "AgroGuia",
+    "slug": "agroguia",
+    "scheme": "agroguia",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#FFFBE6",
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "O AgroGuia precisa acessar suas fotos para anexar imagens."
+        }
+      ],
+      "expo-font",
+      "expo-splash-screen"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.agroguia.app"
+    },
+    "android": {
+      "package": "com.agroguia.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
